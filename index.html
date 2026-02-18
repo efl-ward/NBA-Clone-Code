@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Playoff Oracle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">NBA<span>Oracle</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Teams</a></li>
+                <li><a href="#">Standings</a></li>
+                <li><a href="#" class="active">Playoff Probabilities</a></li>
+                <li><a href="#">Stats</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>2024 NBA Playoff Probability Oracle</h1>
+            <p>Powered by Azure Machine Learning & Historical Data</p>
+        </section>
+
+        <section class="predictions-container">
+            <h2>Eastern Conference</h2>
+            <div class="teams-grid" id="east-teams">
+                <!-- Teams will be populated by JavaScript -->
+            </div>
+
+            <h2>Western Conference</h2>
+            <div class="teams-grid" id="west-teams">
+                <!-- Teams will be populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data updates automatically via GitHub Actions | Azure Blob Storage Static Hosting</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
